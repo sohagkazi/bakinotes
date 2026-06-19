@@ -23,5 +23,6 @@ data class Transaction(
     val amount: Double,
     val type: String, // "DUE" (বাকি) or "PAYMENT" (পরিশোধ)
     val timestamp: Long = System.currentTimeMillis(),
-    val notes: String = ""
+    val notes: String = "",
+    val details: String = ""
 )

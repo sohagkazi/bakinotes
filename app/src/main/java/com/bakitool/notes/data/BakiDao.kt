@@ -26,6 +26,9 @@ interface BakiDao {
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun insertTransactionInternal(transaction: Transaction): Long
 
+    @Update
+    suspend fun updateTransactionInternal(transaction: Transaction)
+
     @Query("DELETE FROM transactions WHERE id = :transactionId")
     suspend fun deleteTransactionInternal(transactionId: Long)
 
@@ -35,6 +38,12 @@ interface BakiDao {
     @androidx.room.Transaction
     suspend fun insertTransaction(transaction: Transaction) {
         insertTransactionInternal(transaction)
+        recalculateCustomerDue(transaction.customerId)
+    }
+
+    @androidx.room.Transaction
+    suspend fun updateTransaction(transaction: Transaction) {
+        updateTransactionInternal(transaction)
         recalculateCustomerDue(transaction.customerId)
     }
 

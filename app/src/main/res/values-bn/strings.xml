@@ -37,7 +37,13 @@
     <string name="add_payment_title">টাকা জমা করুন</string>
     <string name="amount_label">টাকার পরিমাণ *</string>
     <string name="enter_valid_amount">সটীক পরিমাণ লিখুন</string>
-    <string name="notes_label">নোট/বিবরণ (ঐচ্ছিক)</string>
+    <string name="notes_label">নোট (ঐচ্ছিক)</string>
+    <string name="details_label">বাকি বিবরণী (ঐচ্ছিক)</string>
+    <string name="example_due_details">যেমন: চাল ৫ কেজি, ডাল ২ কেজি</string>
+    <string name="details_prefix">বিবরণী: %1$s</string>
+    <string name="edit_transaction">লেনদেন সংশোধন করুন</string>
+    <string name="edit_due_title">বাকি সংশোধন করুন</string>
+    <string name="edit_payment_title">জমা সংশোধন করুন</string>
     <string name="example_due_note">যেমন: খাতা ক্রয়</string>
     <string name="example_payment_note">যেমন: নগদ পরিশোধ</string>
     <string name="save">সংরক্ষণ করুন</string>

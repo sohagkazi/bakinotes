@@ -9,6 +9,7 @@ import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.Delete
+import androidx.compose.material.icons.filled.Edit
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
@@ -39,6 +40,7 @@ fun CustomerDetailScreen(
     var showTransactionDialog by remember { mutableStateOf<String?>(null) }
     var showDeleteCustomerDialog by remember { mutableStateOf(false) }
     var transactionToDelete by remember { mutableStateOf<Transaction?>(null) }
+    var transactionToEdit by remember { mutableStateOf<Transaction?>(null) }
 
     val dateFormat = remember { SimpleDateFormat("dd MMM yyyy, hh:mm a", Locale.getDefault()) }
 
@@ -165,6 +167,7 @@ fun CustomerDetailScreen(
                             TransactionItem(
                                 transaction = trans,
                                 dateFormat = dateFormat,
+                                onEditClick = { transactionToEdit = trans },
                                 onDeleteClick = { transactionToDelete = trans }
                             )
                         }
@@ -179,9 +182,25 @@ fun CustomerDetailScreen(
         AddTransactionDialog(
             type = type,
             onDismiss = { showTransactionDialog = null },
-            onConfirm = { amount, notes ->
-                viewModel.addTransaction(customerId, amount, type, notes, null)
+            onConfirm = { amount, details, notes ->
+                viewModel.addTransaction(customerId, amount, type, details, notes, null)
                 showTransactionDialog = null
+            }
+        )
+    }
+
+    if (transactionToEdit != null) {
+        val trans = transactionToEdit!!
+        AddTransactionDialog(
+            type = trans.type,
+            initialAmount = trans.amount.toString(),
+            initialDetails = trans.details,
+            initialNotes = trans.notes,
+            isEditMode = true,
+            onDismiss = { transactionToEdit = null },
+            onConfirm = { amount, details, notes ->
+                viewModel.updateTransaction(trans.id, customerId, amount, trans.type, details, notes, trans.timestamp)
+                transactionToEdit = null
             }
         )
     }
@@ -240,6 +259,7 @@ fun CustomerDetailScreen(
 fun TransactionItem(
     transaction: Transaction,
     dateFormat: SimpleDateFormat,
+    onEditClick: () -> Unit,
     onDeleteClick: () -> Unit
 ) {
     val isDue = transaction.type == "DUE"
@@ -282,11 +302,19 @@ fun TransactionItem(
                     )
                 }
                 Spacer(modifier = Modifier.height(4.dp))
+                if (transaction.details.isNotEmpty()) {
+                    Text(
+                        text = stringResource(R.string.details_prefix, transaction.details),
+                        fontSize = 14.sp,
+                        fontWeight = FontWeight.Medium
+                    )
+                    Spacer(modifier = Modifier.height(2.dp))
+                }
                 if (transaction.notes.isNotEmpty()) {
                     Text(
                         text = stringResource(R.string.note_prefix, transaction.notes),
-                        fontSize = 14.sp,
-                        fontWeight = FontWeight.Medium
+                        fontSize = 13.sp,
+                        color = Color.Gray
                     )
                     Spacer(modifier = Modifier.height(2.dp))
                 }
@@ -296,13 +324,23 @@ fun TransactionItem(
                     color = Color.Gray
                 )
             }
-            IconButton(onClick = onDeleteClick) {
-                Icon(
-                    Icons.Default.Delete,
-                    contentDescription = stringResource(R.string.delete_transaction),
-                    tint = Color.Gray,
-                    modifier = Modifier.size(20.dp)
-                )
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                IconButton(onClick = onEditClick) {
+                    Icon(
+                        Icons.Default.Edit,
+                        contentDescription = stringResource(R.string.edit_transaction),
+                        tint = Color.Gray,
+                        modifier = Modifier.size(20.dp)
+                    )
+                }
+                IconButton(onClick = onDeleteClick) {
+                    Icon(
+                        Icons.Default.Delete,
+                        contentDescription = stringResource(R.string.delete_transaction),
+                        tint = Color.Gray,
+                        modifier = Modifier.size(20.dp)
+                    )
+                }
             }
         }
     }
@@ -311,19 +349,28 @@ fun TransactionItem(
 @Composable
 fun AddTransactionDialog(
     type: String,
+    initialAmount: String = "",
+    initialDetails: String = "",
+    initialNotes: String = "",
+    isEditMode: Boolean = false,
     onDismiss: () -> Unit,
-    onConfirm: (Double, String) -> Unit
+    onConfirm: (Double, String, String) -> Unit
 ) {
     val isDue = type == "DUE"
-    var amount by remember { mutableStateOf("") }
-    var notes by remember { mutableStateOf("") }
+    var amount by remember { mutableStateOf(initialAmount) }
+    var details by remember { mutableStateOf(initialDetails) }
+    var notes by remember { mutableStateOf(initialNotes) }
     var isAmountError by remember { mutableStateOf(false) }
 
     AlertDialog(
         onDismissRequest = onDismiss,
         title = {
             Text(
-                text = if (isDue) stringResource(R.string.add_due_title) else stringResource(R.string.add_payment_title),
+                text = if (isEditMode) {
+                    if (isDue) stringResource(R.string.edit_due_title) else stringResource(R.string.edit_payment_title)
+                } else {
+                    if (isDue) stringResource(R.string.add_due_title) else stringResource(R.string.add_payment_title)
+                },
                 fontWeight = FontWeight.Bold
             )
         },
@@ -342,6 +389,15 @@ fun AddTransactionDialog(
                     supportingText = { if (isAmountError) Text(stringResource(R.string.enter_valid_amount), color = MaterialTheme.colorScheme.error) },
                     singleLine = true
                 )
+                if (isDue) {
+                    OutlinedTextField(
+                        value = details,
+                        onValueChange = { details = it },
+                        label = { Text(stringResource(R.string.details_label)) },
+                        placeholder = { Text(stringResource(R.string.example_due_details)) },
+                        singleLine = true
+                    )
+                }
                 OutlinedTextField(
                     value = notes,
                     onValueChange = { notes = it },
@@ -358,7 +414,7 @@ fun AddTransactionDialog(
                     if (amountVal == null || amountVal <= 0) {
                         isAmountError = true
                     } else {
-                        onConfirm(amountVal, notes.trim())
+                        onConfirm(amountVal, if (isDue) details.trim() else "", notes.trim())
                     }
                 },
                 colors = ButtonDefaults.buttonColors(

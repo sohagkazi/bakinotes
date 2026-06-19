@@ -37,7 +37,13 @@
     <string name="add_payment_title">Receive Payment</string>
     <string name="amount_label">Amount *</string>
     <string name="enter_valid_amount">Enter a valid amount</string>
-    <string name="notes_label">Notes/Description (Optional)</string>
+    <string name="notes_label">Notes (Optional)</string>
+    <string name="details_label">Due Details (Optional)</string>
+    <string name="example_due_details">e.g. Rice 5kg, Lentils 2kg</string>
+    <string name="details_prefix">Details: %1$s</string>
+    <string name="edit_transaction">Edit Transaction</string>
+    <string name="edit_due_title">Edit Due</string>
+    <string name="edit_payment_title">Edit Payment</string>
     <string name="example_due_note">e.g. Book purchase</string>
     <string name="example_payment_note">e.g. Cash payment</string>
     <string name="save">Save</string>

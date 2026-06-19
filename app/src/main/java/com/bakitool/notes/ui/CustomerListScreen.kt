@@ -162,8 +162,8 @@ fun CustomerListScreen(
     if (showAddDialog) {
         AddCustomerDialog(
             onDismiss = { showAddDialog = false },
-            onConfirm = { name, phone, initialDue ->
-                viewModel.addCustomer(name, phone, initialDue)
+            onConfirm = { name, phone, initialDue, initialDueDetails ->
+                viewModel.addCustomer(name, phone, initialDue, initialDueDetails)
                 showAddDialog = false
             }
         )
@@ -234,11 +234,12 @@ fun CustomerItem(
 @Composable
 fun AddCustomerDialog(
     onDismiss: () -> Unit,
-    onConfirm: (String, String, Double) -> Unit
+    onConfirm: (String, String, Double, String) -> Unit
 ) {
     var name by remember { mutableStateOf("") }
     var phone by remember { mutableStateOf("") }
     var initialDue by remember { mutableStateOf("") }
+    var initialDueDetails by remember { mutableStateOf("") }
     var isNameError by remember { mutableStateOf(false) }
 
     AlertDialog(
@@ -272,6 +273,13 @@ fun AddCustomerDialog(
                     placeholder = { Text("0.00") },
                     singleLine = true
                 )
+                OutlinedTextField(
+                    value = initialDueDetails,
+                    onValueChange = { initialDueDetails = it },
+                    label = { Text(stringResource(R.string.details_label)) },
+                    placeholder = { Text(stringResource(R.string.example_due_details)) },
+                    singleLine = true
+                )
             }
         },
         confirmButton = {
@@ -281,7 +289,7 @@ fun AddCustomerDialog(
                         isNameError = true
                     } else {
                         val dueVal = initialDue.normalizeDigits().toDoubleOrNull() ?: 0.0
-                        onConfirm(name.trim(), phone.normalizeDigits().trim(), dueVal)
+                        onConfirm(name.trim(), phone.normalizeDigits().trim(), dueVal, initialDueDetails.trim())
                     }
                 }
             ) {

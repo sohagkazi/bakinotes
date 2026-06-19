@@ -35,7 +35,7 @@ class BakiViewModel(application: Application) : AndroidViewModel(application) {
         _searchQuery.value = query
     }
 
-    fun addCustomer(name: String, phone: String, initialDue: Double) {
+    fun addCustomer(name: String, phone: String, initialDue: Double, initialDetails: String) {
         viewModelScope.launch {
             val customer = Customer(name = name, phone = phone, totalDue = 0.0)
             val customerId = bakiDao.insertCustomer(customer)
@@ -45,6 +45,7 @@ class BakiViewModel(application: Application) : AndroidViewModel(application) {
                         customerId = customerId,
                         amount = initialDue,
                         type = "DUE",
+                        details = initialDetails,
                         notes = getApplication<Application>().getString(R.string.initial_due_note)
                     )
                 )
@@ -58,7 +59,7 @@ class BakiViewModel(application: Application) : AndroidViewModel(application) {
         }
     }
 
-    fun addTransaction(customerId: Long, amount: Double, type: String, notes: String, customTime: Long?) {
+    fun addTransaction(customerId: Long, amount: Double, type: String, details: String, notes: String, customTime: Long?) {
         viewModelScope.launch {
             bakiDao.insertTransaction(
                 Transaction(
@@ -66,7 +67,24 @@ class BakiViewModel(application: Application) : AndroidViewModel(application) {
                     amount = amount,
                     type = type,
                     timestamp = customTime ?: System.currentTimeMillis(),
+                    details = details,
                     notes = notes
+                )
+            )
+        }
+    }
+
+    fun updateTransaction(transactionId: Long, customerId: Long, amount: Double, type: String, details: String, notes: String, timestamp: Long) {
+        viewModelScope.launch {
+            bakiDao.updateTransaction(
+                Transaction(
+                    id = transactionId,
+                    customerId = customerId,
+                    amount = amount,
+                    type = type,
+                    details = details,
+                    notes = notes,
+                    timestamp = timestamp
                 )
             )
         }
