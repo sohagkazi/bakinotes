@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">বাকি নোটস</string>
+    <string name="app_title">বাকি নোটস (Baki Notes)</string>
+    <string name="total_customers">মোট কাস্টমার</string>
+    <string name="total_due">মোট বাকি টাকা</string>
+    <string name="search_customer_placeholder">কাস্টমার খুঁজুন (নাম বা মোবাইল)</string>
+    <string name="clear">ক্লিয়ার</string>
+    <string name="no_customers">কোনো কাস্টমার নেই। নিচে + বাটনে ক্লিক করে যোগ করুন।</string>
+    <string name="no_customers_found">কোনো কাস্টমার পাওয়া যায়নি।</string>
+    <string name="mobile_prefix">মোবাইল: %1$s</string>
+    <string name="due_amount">বাকি টাকা</string>
+    <string name="add_new_customer">নতুন কাস্টমার যোগ করুন</string>
+    <string name="customer_name_label">কাস্টমারের নাম *</string>
+    <string name="customer_name_required">নাম দেওয়া আবশ্যিক</string>
+    <string name="mobile_number_label">মোবাইল নম্বর (ঐচ্ছিক)</string>
+    <string name="initial_due_label">পূর্বের বাকি টাকা (যদি থাকে)</string>
+    <string name="add">যোগ করুন</string>
+    <string name="cancel">বাতিল</string>
+    <string name="customer_detail">কাস্টমার বিবরণ</string>
+    <string name="go_back">ফিরে যান</string>
+    <string name="delete_customer">কাস্টমার মুছুন</string>
+    <string name="add_due">বাকি যোগ (+)</string>
+    <string name="add_payment">টাকা জমা (-)</string>
+    <string name="ledger_title">লেনদেনের খতিয়ান (Ledger)</string>
+    <string name="no_transactions">কোনো লেনদেনের ইতিহাস নেই।</string>
+    <string name="delete_customer_confirm_title">কাস্টমার ডিলিট করুন?</string>
+    <string name="delete_customer_confirm_message">আপনি কি নিশ্চিতভাবে এই কাস্টমার এবং তার সমস্ত লেনদেনের তথ্য মুছে ফেলতে চান?</string>
+    <string name="yes_delete">হ্যাঁ, ডিলিট করুন</string>
+    <string name="delete_transaction_confirm_title">লেনদেন ডিলিট করুন?</string>
+    <string name="delete_transaction_confirm_message">আপনি কি নিশ্চিতভাবে এই লেনদেনটি মুছে ফেলতে চান? এতে কাস্টমারের মোট বাকি টাকা আপডেট হয়ে যাবে।</string>
+    <string name="due">বাকি</string>
+    <string name="payment">জমা</string>
+    <string name="note_prefix">নোট: %1$s</string>
+    <string name="delete_transaction">লেনদেন মুছুন</string>
+    <string name="add_due_title">নতুন বাকি যোগ করুন</string>
+    <string name="add_payment_title">টাকা জমা করুন</string>
+    <string name="amount_label">টাকার পরিমাণ *</string>
+    <string name="enter_valid_amount">সটীক পরিমাণ লিখুন</string>
+    <string name="notes_label">নোট/বিবরণ (ঐচ্ছিক)</string>
+    <string name="example_due_note">যেমন: খাতা ক্রয়</string>
+    <string name="example_payment_note">যেমন: নগদ পরিশোধ</string>
+    <string name="save">সংরক্ষণ করুন</string>
+    <string name="initial_due_note">প্রারম্ভিক বাকি (Initial Due)</string>
+    <string name="change_language">ভাষা পরিবর্তন করুন</string>
+    <string name="select_language">ভাষা নির্বাচন করুন</string>
+</resources>

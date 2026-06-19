@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">باقی نوٹس</string>
+    <string name="app_title">باقی نوٹس (Baki Notes)</string>
+    <string name="total_customers">کل گاہک</string>
+    <string name="total_due">کل بقایا رقم</string>
+    <string name="search_customer_placeholder">گاہک تلاش کریں (نام یا موبائل)</string>
+    <string name="clear">صاف کریں</string>
+    <string name="no_customers">کوئی گاہک نہیں ہے۔ شامل کرنے کے لیے + دبائیں۔</string>
+    <string name="no_customers_found">کوئی گاہک نہیں ملا۔</string>
+    <string name="mobile_prefix">موبائل: %1$s</string>
+    <string name="due_amount">بقایا رقم</string>
+    <string name="add_new_customer">نیا گاہک شامل کریں</string>
+    <string name="customer_name_label">گاہک کا نام *</string>
+    <string name="customer_name_required">نام لکھنا لازمی ہے</string>
+    <string name="mobile_number_label">موبائل نمبر (اختیاری)</string>
+    <string name="initial_due_label">سابقہ بقایا رقم (اگر کوئی ہے)</string>
+    <string name="add">شامل کریں</string>
+    <string name="cancel">منسوخ کریں</string>
+    <string name="customer_detail">گاہک کی تفصیلات</string>
+    <string name="go_back">واپس جائیں</string>
+    <string name="delete_customer">گاہک کو حذف کریں</string>
+    <string name="add_due">بقایا رقم شامل کریں (+)</string>
+    <string name="add_payment">ادائیگی شامل کریں (-)</string>
+    <string name="ledger_title">لین دین کا کھاتہ (Ledger)</string>
+    <string name="no_transactions">لین دین کی کوئی تاریخ نہیں ہے۔</string>
+    <string name="delete_customer_confirm_title">گاہک کو حذف کریں؟</string>
+    <string name="delete_customer_confirm_message">کیا آپ یقیناً اس گاہک اور اس کے لین دین کی تمام معلومات کو حذف کرنا چاہتے ہیں؟</string>
+    <string name="yes_delete">جی ہاں، حذف کریں</string>
+    <string name="delete_transaction_confirm_title">لین دین حذف کریں؟</string>
+    <string name="delete_transaction_confirm_message">کیا آپ یقیناً اس لین دین کو حذف کرنا چاہتے ہیں؟ اس سے گاہک کی کل بقایا رقم اپڈیٹ ہو جائے گی۔</string>
+    <string name="due">بقایا</string>
+    <string name="payment">جمع</string>
+    <string name="note_prefix">نوٹ: %1$s</string>
+    <string name="delete_transaction">لین دین کو حذف کریں</string>
+    <string name="add_due_title">نئی بقایا رقم شامل کریں</string>
+    <string name="add_payment_title">رقم جمع کریں</string>
+    <string name="amount_label">رقم *</string>
+    <string name="enter_valid_amount">درست رقم لکھیں</string>
+    <string name="notes_label">نوٹ/تفصیل (اختیاری)</string>
+    <string name="example_due_note">جیسے: کتاب کی خریداری</string>
+    <string name="example_payment_note">جیسے: نقد ادائیگی</string>
+    <string name="save">محفوظ کریں</string>
+    <string name="initial_due_note">ابتدائی بقایا رقم</string>
+    <string name="change_language">زبان تبدیل کریں</string>
+    <string name="select_language">زبان منتخب کریں</string>
+</resources>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">बाकी नोट्स</string>
+    <string name="app_title">बाकी नोट्स (Baki Notes)</string>
+    <string name="total_customers">कुल ग्राहक</string>
+    <string name="total_due">कुल बकाया</string>
+    <string name="search_customer_placeholder">ग्राहक खोजें (नाम या मोबाइल)</string>
+    <string name="clear">साफ करें</string>
+    <string name="no_customers">कोई ग्राहक नहीं है। जोड़ने के लिए + दबाएं।</string>
+    <string name="no_customers_found">कोई ग्राहक नहीं मिला।</string>
+    <string name="mobile_prefix">मोबाइल: %1$s</string>
+    <string name="due_amount">बकाया राशि</string>
+    <string name="add_new_customer">नया ग्राहक जोड़ें</string>
+    <string name="customer_name_label">ग्राहक का नाम *</string>
+    <string name="customer_name_required">नाम आवश्यक है</string>
+    <string name="mobile_number_label">मोबाइल नंबर (वैकल्पिक)</string>
+    <string name="initial_due_label">पिछला बकाया (यदि कोई हो)</string>
+    <string name="add">जोड़ें</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="customer_detail">ग्राहक का विवरण</string>
+    <string name="go_back">वापस जाएं</string>
+    <string name="delete_customer">ग्राहक हटाएं</string>
+    <string name="add_due">बकाया जोड़ें (+)</string>
+    <string name="add_payment">भुगतान जोड़ें (-)</string>
+    <string name="ledger_title">लेन-देन का बहीखाता (Ledger)</string>
+    <string name="no_transactions">कोई लेन-देन का इतिहास नहीं है।</string>
+    <string name="delete_customer_confirm_title">ग्राहक को हटाएं?</string>
+    <string name="delete_customer_confirm_message">क्या आप वाकई इस ग्राहक और उनके सभी लेन-देन के इतिहास को हटाना चाहते हैं?</string>
+    <string name="yes_delete">हाँ, हटाएं</string>
+    <string name="delete_transaction_confirm_title">लेन-देन हटाएं?</string>
+    <string name="delete_transaction_confirm_message">क्या आप वाकई इस लेन-देन को हटाना चाहते हैं? इससे ग्राहक का कुल बकाया अपडेट हो जाएगा.</string>
+    <string name="due">बकाया</string>
+    <string name="payment">जमा</string>
+    <string name="note_prefix">नोट: %1$s</string>
+    <string name="delete_transaction">लेन-देन हटाएं</string>
+    <string name="add_due_title">नया बकाया जोड़ें</string>
+    <string name="add_payment_title">भुगतान प्राप्त करें</string>
+    <string name="amount_label">राशि *</string>
+    <string name="enter_valid_amount">मान्य राशि दर्ज करें</string>
+    <string name="notes_label">नोट/विवरण (वैकल्पिक)</string>
+    <string name="example_due_note">जैसे: पुस्तक खरीद</string>
+    <string name="example_payment_note">जैसे: नकद भुगतान</string>
+    <string name="save">सहेजें</string>
+    <string name="initial_due_note">प्रारंभिक बकाया (Initial Due)</string>
+    <string name="change_language">भाषा बदलें</string>
+    <string name="select_language">भाषा चुनें</string>
+</resources>

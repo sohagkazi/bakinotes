@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ملاحظات باكي</string>
+    <string name="app_title">ملاحظات باكي (Baki Notes)</string>
+    <string name="total_customers">إجمالي العملاء</string>
+    <string name="total_due">إجمالي المستحق</string>
+    <string name="search_customer_placeholder">البحث عن عميل (الاسم أو الهاتف)</string>
+    <string name="clear">مسح</string>
+    <string name="no_customers">لا يوجد عملاء. انقر فوق + للإضافة.</string>
+    <string name="no_customers_found">لم يتم العثور على عملاء.</string>
+    <string name="mobile_prefix">الهاتف: %1$s</string>
+    <string name="due_amount">المبلغ المستحق</string>
+    <string name="add_new_customer">إضافة عميل جديد</string>
+    <string name="customer_name_label">اسم العميل *</string>
+    <string name="customer_name_required">الاسم مطلوب</string>
+    <string name="mobile_number_label">رقم الهاتف (اختياري)</string>
+    <string name="initial_due_label">المستحق السابق (إن وجد)</string>
+    <string name="add">إضافة</string>
+    <string name="cancel">إلغاء</string>
+    <string name="customer_detail">تفاصيل العميل</string>
+    <string name="go_back">العودة</string>
+    <string name="delete_customer">حذف العميل</string>
+    <string name="add_due">إضافة مستحق (+)</string>
+    <string name="add_payment">دفع مبلغ (-)</string>
+    <string name="ledger_title">دفتر الحسابات (Ledger)</string>
+    <string name="no_transactions">لا يوجد سجل معاملات.</string>
+    <string name="delete_customer_confirm_title">حذف العميل؟</string>
+    <string name="delete_customer_confirm_message">هل أنت متأكد من أنك تريد حذف هذا العميل وجميع سجلات معاملاته؟</string>
+    <string name="yes_delete">نعم، حذف</string>
+    <string name="delete_transaction_confirm_title">حذف المعاملة؟</string>
+    <string name="delete_transaction_confirm_message">هل أنت متأكد من أنك تريد حذف هذه المعاملة؟ سيؤدي ذلك إلى تحديث إجمالي المستحق للعميل.</string>
+    <string name="due">مستحق</string>
+    <string name="payment">دفعة</string>
+    <string name="note_prefix">ملاحظة: %1$s</string>
+    <string name="delete_transaction">حذف المعاملة</string>
+    <string name="add_due_title">إضافة مستحق جديد</string>
+    <string name="add_payment_title">استلام دفعة</string>
+    <string name="amount_label">المبلغ *</string>
+    <string name="enter_valid_amount">أدخل مبلغاً صحيحاً</string>
+    <string name="notes_label">ملاحظات/الوصف (اختياري)</string>
+    <string name="example_due_note">مثل: شراء كتاب</string>
+    <string name="example_payment_note">مثل: دفع نقدي</string>
+    <string name="save">حفظ</string>
+    <string name="initial_due_note">المستحق الأولية</string>
+    <string name="change_language">تغيير اللغة</string>
+    <string name="select_language">اختر اللغة</string>
+</resources>

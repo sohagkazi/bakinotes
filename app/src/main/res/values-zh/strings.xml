@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Baki 记事本</string>
+    <string name="app_title">Baki 记事本 (Baki Notes)</string>
+    <string name="total_customers">客户总数</string>
+    <string name="total_due">总欠款</string>
+    <string name="search_customer_placeholder">搜索客户 (姓名或电话)</string>
+    <string name="clear">清除</string>
+    <string name="no_customers">暂无客户。点击 + 添加。</string>
+    <string name="no_customers_found">未找到客户。</string>
+    <string name="mobile_prefix">手机: %1$s</string>
+    <string name="due_amount">欠款金额</string>
+    <string name="add_new_customer">添加新客户</string>
+    <string name="customer_name_label">客户姓名 *</string>
+    <string name="customer_name_required">姓名是必填项</string>
+    <string name="mobile_number_label">手机号码 (选填)</string>
+    <string name="initial_due_label">之前的欠款 (如果有)</string>
+    <string name="add">添加</string>
+    <string name="cancel">取消</string>
+    <string name="customer_detail">客户详情</string>
+    <string name="go_back">返回</string>
+    <string name="delete_customer">删除客户</string>
+    <string name="add_due">添加欠款 (+)</string>
+    <string name="add_payment">记录收款 (-)</string>
+    <string name="ledger_title">交易账本 (Ledger)</string>
+    <string name="no_transactions">暂无交易记录。</string>
+    <string name="delete_customer_confirm_title">删除客户吗？</string>
+    <string name="delete_customer_confirm_message">您确定要删除该客户及其所有交易记录吗？</string>
+    <string name="yes_delete">是，删除</string>
+    <string name="delete_transaction_confirm_title">删除交易吗？</string>
+    <string name="delete_transaction_confirm_message">您确定要删除这条交易记录吗？这将更新客户的总欠款。</string>
+    <string name="due">欠款</string>
+    <string name="payment">已收</string>
+    <string name="note_prefix">备注: %1$s</string>
+    <string name="delete_transaction">删除交易</string>
+    <string name="add_due_title">添加新欠款</string>
+    <string name="add_payment_title">记录收款</string>
+    <string name="amount_label">金额 *</string>
+    <string name="enter_valid_amount">请输入有效金额</string>
+    <string name="notes_label">备注/描述 (选填)</string>
+    <string name="example_due_note">例如：购买图书</string>
+    <string name="example_payment_note">例如：现金支付</string>
+    <string name="save">保存</string>
+    <string name="initial_due_note">初始欠款</string>
+    <string name="change_language">更改语言</string>
+    <string name="select_language">选择语言</string>
+</resources>

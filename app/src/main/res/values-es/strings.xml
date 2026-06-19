@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Notas de Baki</string>
+    <string name="app_title">Notas de Baki (Baki Notes)</string>
+    <string name="total_customers">Clientes Totales</string>
+    <string name="total_due">Saldo Pendiente</string>
+    <string name="search_customer_placeholder">Buscar cliente (nombre o tel)</string>
+    <string name="clear">Borrar</string>
+    <string name="no_customers">Sin clientes. Toca + para agregar.</string>
+    <string name="no_customers_found">No se encontraron clientes.</string>
+    <string name="mobile_prefix">Móvil: %1$s</string>
+    <string name="due_amount">Deuda</string>
+    <string name="add_new_customer">Agregar Nuevo Cliente</string>
+    <string name="customer_name_label">Nombre del cliente *</string>
+    <string name="customer_name_required">El nombre es obligatorio</string>
+    <string name="mobile_number_label">Número de móvil (Opcional)</string>
+    <string name="initial_due_label">Deuda anterior (si la hay)</string>
+    <string name="add">Agregar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="customer_detail">Detalles del Cliente</string>
+    <string name="go_back">Volver</string>
+    <string name="delete_customer">Eliminar Cliente</string>
+    <string name="add_due">Agregar Deuda (+)</string>
+    <string name="add_payment">Recibir Pago (-)</string>
+    <string name="ledger_title">Libro Contable (Ledger)</string>
+    <string name="no_transactions">Sin historial de transacciones.</string>
+    <string name="delete_customer_confirm_title">¿Eliminar Cliente?</string>
+    <string name="delete_customer_confirm_message">¿Está seguro de que desea eliminar este cliente y todo su historial de transacciones?</string>
+    <string name="yes_delete">Sí, Eliminar</string>
+    <string name="delete_transaction_confirm_title">¿Eliminar Transacción?</string>
+    <string name="delete_transaction_confirm_message">¿Está seguro de que desea eliminar esta transacción? Esto actualizará el saldo pendiente del cliente.</string>
+    <string name="due">Deuda</string>
+    <string name="payment">Pago</string>
+    <string name="note_prefix">Nota: %1$s</string>
+    <string name="delete_transaction">Eliminar Transacción</string>
+    <string name="add_due_title">Agregar Nueva Deuda</string>
+    <string name="add_payment_title">Recibir Pago</string>
+    <string name="amount_label">Monto *</string>
+    <string name="enter_valid_amount">Ingrese un monto válido</string>
+    <string name="notes_label">Notas/Descripción (Opcional)</string>
+    <string name="example_due_note">ej. Compra de libro</string>
+    <string name="example_payment_note">ej. Pago en efectivo</string>
+    <string name="save">Guardar</string>
+    <string name="initial_due_note">Deuda Inicial</string>
+    <string name="change_language">Cambiar Idioma</string>
+    <string name="select_language">Seleccionar Idioma</string>
+</resources>
