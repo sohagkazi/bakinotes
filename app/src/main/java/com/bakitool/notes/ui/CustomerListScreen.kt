@@ -280,8 +280,8 @@ fun AddCustomerDialog(
                     if (name.isBlank()) {
                         isNameError = true
                     } else {
-                        val dueVal = initialDue.toDoubleOrNull() ?: 0.0
-                        onConfirm(name.trim(), phone.trim(), dueVal)
+                        val dueVal = initialDue.normalizeDigits().toDoubleOrNull() ?: 0.0
+                        onConfirm(name.trim(), phone.normalizeDigits().trim(), dueVal)
                     }
                 }
             ) {

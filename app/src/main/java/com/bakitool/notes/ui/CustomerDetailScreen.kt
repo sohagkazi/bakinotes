@@ -354,7 +354,7 @@ fun AddTransactionDialog(
         confirmButton = {
             Button(
                 onClick = {
-                    val amountVal = amount.toDoubleOrNull()
+                    val amountVal = amount.normalizeDigits().toDoubleOrNull()
                     if (amountVal == null || amountVal <= 0) {
                         isAmountError = true
                     } else {
